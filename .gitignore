@@ -1,4 +1,10 @@
 *.exe
 *.out
+*.o
+*.obj
 calc
 history.txt
+test_history_tmp.txt
+.clangd
+.vscode/
+.github/
